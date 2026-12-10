@@ -29,10 +29,10 @@ I wrote **puppeteer-sharp**, and the original `playwright-sharp` that became Mic
 ## ✍️ Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Yet another &quot;I build a software factory&quot; post. Part 4](https://www.hardkoded.com/blog/yet-another-software-factory-post-part-4) — Dec 9, 2026
 - [Yet another &quot;I build a software factory&quot; post. Part 3](https://www.hardkoded.com/blog/yet-another-software-factory-post-part-3) — Dec 8, 2026
 - [Life is flaky](https://www.hardkoded.com/blog/life-is-flaky) — Nov 24, 2026
-- [Talking to GPT from a WinForms app](https://www.hardkoded.com/blog/talking-to-gpt-from-winforms) — Nov 20, 2026
-- [Vercel AI for .NET devs!](https://www.hardkoded.com/blog/vercel-ai-for-dotnet-devs) — Nov 18, 2026<!-- BLOG-POST-LIST:END -->
+- [Talking to GPT from a WinForms app](https://www.hardkoded.com/blog/talking-to-gpt-from-winforms) — Nov 20, 2026<!-- BLOG-POST-LIST:END -->
 
 ➡️ [More on hardkoded.com](https://www.hardkoded.com) ⬅️
 
